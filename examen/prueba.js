@@ -9,3 +9,4 @@ let minutos=parseInt(TMT/60);
 let segundos=parseInt(TMT - (minutos * 60));
 alert("el tiempo de llegada son de "+hora+" horas,"+minutos+" minutos y "+segundos+" segundos")
 alert("ruben no sabe hacer un alert");
+let frutas = ["mango", "torta","almendron"];
